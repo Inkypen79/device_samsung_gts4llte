@@ -307,18 +307,8 @@ vendor/bin/hw/vendor.display.color@1.0-service
 vendor/bin/hw/vendor.qti.hardware.qdutils_disp@1.0-service-qti
 vendor/etc/init/vendor.display.color@1.0-service.rc
 vendor/etc/init/vendor.qti.hardware.qdutils_disp@1.0-service-qti.rc
-vendor/lib/egl/eglSubDriverAndroid.so
-vendor/lib/egl/libEGL_adreno.so;SYMLINK=vendor/lib/libEGL_adreno.so
-vendor/lib/egl/libGLESv1_CM_adreno.so
-vendor/lib/egl/libGLESv2_adreno.so
 vendor/lib/egl/libQTapGLES.so
-vendor/lib/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib/libq3dtools_adreno.so
-vendor/lib/egl/libq3dtools_esx.so
-vendor/lib/hw/vulkan.msm8998.so
-vendor/lib/libadreno_utils.so
 vendor/lib/libdiag.so
-vendor/lib/libgsl.so
-vendor/lib/libllvm-glnext.so
 vendor/lib/libsdedrm.so
 vendor/lib/libsdm-color.so
 vendor/lib/libsdm-diag.so
@@ -330,18 +320,8 @@ vendor/lib/vendor.display.color@1.1.so
 vendor/lib/vendor.display.color@1.2.so
 vendor/lib/vendor.display.postproc@1.0.so
 vendor/lib/vendor.qti.hardware.qdutils_disp@1.0.so
-vendor/lib64/egl/eglSubDriverAndroid.so
-vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so
-vendor/lib64/egl/libGLESv1_CM_adreno.so
-vendor/lib64/egl/libGLESv2_adreno.so
 vendor/lib64/egl/libQTapGLES.so
-vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so
-vendor/lib64/egl/libq3dtools_esx.so
-vendor/lib64/hw/vulkan.msm8998.so
-vendor/lib64/libadreno_utils.so
 vendor/lib64/libdiag.so
-vendor/lib64/libgsl.so
-vendor/lib64/libllvm-glnext.so
 vendor/lib64/libsdedrm.so
 vendor/lib64/libsdm-color.so
 vendor/lib64/libsdm-diag.so
@@ -437,6 +417,37 @@ vendor/lib64/hw/gatekeeper.mdfpp.so
 vendor/lib64/hw/gatekeeper.msm8998.so
 vendor/lib64/vendor.trustonic.tee@1.0.so
 vendor/lib64/vendor.trustonic.teeregistry@1.0.so
+
+# Graphics - from taimen-user-11-RP1A.201005.004.A1-6934943-release-keys
+vendor/lib/egl/eglSubDriverAndroid.so;SYMLINK=vendor/lib/eglSubDriverAndroid.so|1626fe65bbeb29b8072d4448d30ed3c1acbab8fd
+vendor/lib/egl/libEGL_adreno.so;SYMLINK=vendor/lib/libEGL_adreno.so|5f205e8e61b11339681b63a999960ecaf73e68dd
+vendor/lib/egl/libGLESv1_CM_adreno.so;SYMLINK=vendor/lib/libGLESv1_CM_adreno.so|701afdaca670a639da608d6aaaef35cc13539d91
+vendor/lib/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib/libGLESv2_adreno.so|975f265f675e3916431a6ba13ab7c5007ae2d115
+vendor/lib/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib/libq3dtools_adreno.so|faac3a7bf40ac604187f2d4b18acd83f10bfdf39
+vendor/lib/egl/libq3dtools_esx.so;SYMLINK=vendor/lib/libq3dtools_esx.so|d734ba67d2a7d8ad1da6c2b70009a8284dac907c
+vendor/lib/libC2D2.so|d1d61bb2f808d6674df0ba488fc21fc343d76448
+vendor/lib/libCB.so|1388b73a0cb6c217ec1ccaffa551d3b11223690b
+vendor/lib/libadreno_utils.so|e5e139df49b28c6e4c86ef0834f65902cba417da
+vendor/lib/libc2d30_bltlib.so|8b322e28528cb8b809583b8993ab721ddf77d262
+vendor/lib/libgsl.so|7ca8850220224f7fd3e98d0afa305d465c95a0b8
+vendor/lib/libllvm-glnext.so|ba7c741f5c57a6c3fc5f45b39ec395958e22ae33
+vendor/lib/libllvm-qcom.so|d8dac9efbecb3f9cd18c2fc3fb5eeae8f7ee711b
+vendor/lib64/egl/eglSubDriverAndroid.so;SYMLINK=vendor/lib64/eglSubDriverAndroid.so|61c6f382f0e0a81605006c3aefcfea48e9413a48
+vendor/lib64/egl/libEGL_adreno.so;SYMLINK=vendor/lib64/libEGL_adreno.so|45b70c1a5558310cc496cdd0d40f8786c797324f
+vendor/lib64/egl/libGLESv1_CM_adreno.so;SYMLINK=vendor/lib64/libGLESv1_CM_adreno.so|7aefd667c43615f59afa7681a901e00ead3cdbda
+vendor/lib64/egl/libGLESv2_adreno.so;SYMLINK=vendor/lib64/libGLESv2_adreno.so|52c992bae2b2fdc738f15d4fede7753710ace12f
+vendor/lib64/egl/libq3dtools_adreno.so;SYMLINK=vendor/lib64/libq3dtools_adreno.so|4650e44cbc156a14692e8fc46b616e942d481051
+vendor/lib64/egl/libq3dtools_esx.so;SYMLINK=vendor/lib64/libq3dtools_esx.so|5005ba392e567ee7d39945627495a3e72bcb7d72
+vendor/lib64/libC2D2.so|6f654c9bfc9f246b4fa015feb19a787234906f81
+vendor/lib64/libCB.so|0f108fa6772c3ca9e5c1208a04677b1715de6477
+vendor/lib64/libadreno_utils.so|47a247a0d597d5206ee64883180e2cd6b0a84140
+vendor/lib64/libc2d30_bltlib.so|c191be93eac34b27e6515163d64a5f375784cfc2
+vendor/lib64/libgsl.so|b708bdf03dde86f3214060b93a8a0ca56196e1cb
+vendor/lib64/libllvm-glnext.so|78bb8d245478e212412e34c49eb1120e875cd0b9
+vendor/lib64/libllvm-qcom.so|5b9c69743b6563094fb6879135c32e29acaccafa
+
+# Graphics (Vulkan) - from taimen-user-11-RP1A.201005.004.A1-6934943-release-keys
+vendor/lib64/hw/vulkan.adreno.so|f94a78f9ef05271c4110b3ebc69b751b174c7586
 
 # GNSS
 vendor/bin/hw/android.hardware.gnss@2.0-service-qti
@@ -556,7 +567,6 @@ system/lib64/libQSEEComAPI_system.so
 #vendor/bin/hw/android.hardware.media.omx@1.0-service
 #vendor/etc/init/android.hardware.media.omx@1.0-service.rc
 vendor/etc/seccomp_policy/mediacodec.policy
-vendor/lib/libCB.so
 vendor/lib/libOmxAacDec.so
 vendor/lib/libOmxAacEnc.so
 vendor/lib/libOmxAlacDec.so
@@ -587,7 +597,6 @@ vendor/lib/libvpphvx.so
 vendor/lib/libvpplibrary.so
 vendor/lib/vendor.qti.hardware.vpp@1.1.so
 vendor/lib/vendor.qti.hardware.vpp@1.2.so
-vendor/lib64/libCB.so
 vendor/lib64/libOmxAacDec.so
 vendor/lib64/libOmxAacEnc.so
 vendor/lib64/libOmxAlacDec.so
@@ -1076,7 +1085,6 @@ vendor/lib/Y13UL_libchromatix_s5k3l2xx_zsl_preview.so
 vendor/lib/Y13UL_libchromatix_s5k3l2xx_zsl_video.so
 vendor/lib/libAlacSwDec.so
 vendor/lib/libApeSwDec.so
-vendor/lib/libC2D2.so
 vendor/lib/libFlacSwDec.so
 vendor/lib/libGPreqcancel.so
 vendor/lib/libI420colorconvert.so
@@ -1116,7 +1124,6 @@ vendor/lib/libbccQTI.so
 vendor/lib/libblurdetection.so
 vendor/lib/libblurdetection_interface.so
 #vendor/lib/libbt-hidlclient.so
-vendor/lib/libc2d30_bltlib.so
 vendor/lib/libcamera2ndk_vendor.so
 vendor/lib/libcirrusspkrprot.so
 vendor/lib/libcomprcapture.so
@@ -1158,7 +1165,6 @@ vendor/lib/libjpegehw.so
 vendor/lib/libkeymasterdeviceutils.so
 vendor/lib/libkeymasterprovision.so
 vendor/lib/libkeymasterutils.so
-vendor/lib/libllvm-qcom.so
 vendor/lib/liblowi_wifihal.so
 vendor/lib/liblqe.so
 vendor/lib/libmdsprpc.so
@@ -1259,7 +1265,6 @@ vendor/lib64/hw/vendor.samsung.hardware.gnss@2.0-impl-sec.so
 vendor/lib64/ftm_fm_lib.so
 vendor/lib64/libAlacSwDec.so
 vendor/lib64/libApeSwDec.so
-vendor/lib64/libC2D2.so
 vendor/lib64/libFlacSwDec.so
 vendor/lib64/libGPreqcancel.so
 vendor/lib64/libI420colorconvert.so
@@ -1285,7 +1290,6 @@ vendor/lib64/libbccQTI.so
 vendor/lib64/libblurdetection.so
 vendor/lib64/libblurdetection_interface.so
 #vendor/lib64/libbt-hidlclient.so
-vendor/lib64/libc2d30_bltlib.so
 vendor/lib64/libcamera2ndk_vendor.so
 vendor/lib64/libdiagjni.so
 vendor/lib64/libdisp-aba.so
@@ -1314,7 +1318,6 @@ vendor/lib64/libhypermotion_interface.so
 vendor/lib64/libkeymasterdeviceutils.so
 vendor/lib64/libkeymasterprovision.so
 vendor/lib64/libkeymasterutils.so
-vendor/lib64/libllvm-qcom.so
 vendor/lib64/liblowi_wifihal.so
 vendor/lib64/liblqe.so
 vendor/lib64/libmdsprpc.so
