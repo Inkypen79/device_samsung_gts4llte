@@ -76,3 +76,7 @@
 
 /(vendor|system/vendor)/bin/hw/vendor\.trustonic\.tee@1\.0-service		u:object_r:hal_tee_default_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.trustonic\.teeregistry@1\.0-service	u:object_r:hal_teeregistry_default_exec:s0
+
+# Iris
+/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.face-service\.samsung-iris	u:object_r:hal_face_default_exec:s0
+/data/vendor/iris(/.*)?					u:object_r:iris_data_file:s0

@@ -45,6 +45,18 @@ blob_fixups: blob_fixups_user_type = {
     ('vendor/lib/libhifills.so', 'vendor/lib64/libhifills.so'): blob_fixup()
         .add_needed('libdemangle.so')
         .add_needed('libprocessgroup.so'),
+    ('vendor/lib64/libIrisService.so'): blob_fixup()
+        .remove_needed('libgui.so')
+        .remove_needed('libui.so')
+        .remove_needed('libbinder.so')
+        .remove_needed('libstagefright_foundation.so')
+        .remove_needed('libsavscmn.so')
+        .remove_needed('libexif.so')
+        .remove_needed('libexpat.so')
+        .add_needed('libshim_iris.so'),
+    ('vendor/lib64/libIrisTlc.so'): blob_fixup()
+        .replace_needed('libQSEEComAPI_system.so', 'libQSEEComAPI.so')
+        .remove_needed('libbinder.so'),
     ('vendor/lib/libsec-ril.so', 'vendor/lib64/libsec-ril.so'): blob_fixup()
         .replace_needed('libcutils.so', 'libcutils-v29.so')
         .binary_regex_replace(b'data/misc/radio/', b'data/vendor/sec/'),

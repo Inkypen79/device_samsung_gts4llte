@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- The iris HAL does not implement the require attention feature. -->
+    <bool name="config_face_attention_supported">false</bool>
+
+    <!-- The iris HAL opens the IR camera itself and draws the enrollment
+         preview into the Surface it is given. -->
+    <bool name="config_face_enroll_hal_owns_camera">true</bool>
+</resources>

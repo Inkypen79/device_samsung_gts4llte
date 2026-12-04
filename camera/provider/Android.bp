@@ -6,7 +6,10 @@
 cc_defaults {
     name: "camera_service_aidl_defaults.samsung",
     defaults: ["samsung_camera3_defaults"],
-    vintf_fragments: ["android.hardware.camera.provider-service.samsung-msm8998.xml"],
+    vintf_fragments: [
+        "android.hardware.camera.provider-service.samsung-msm8998.xml",
+        "vendor.samsung.hardware.camera.iris-service.xml",
+    ],
     vendor: true,
     relative_install_path: "hw",
     cppflags: select(soong_config_variable("samsungCameraVars", "extra_ids"), {
@@ -16,6 +19,7 @@ cc_defaults {
     srcs: [
         "service.cpp",
         "CameraProvider.cpp",
+        "IrisCamera.cpp",
     ],
     shared_libs: [
         "android.hardware.camera.common-V1-ndk",
@@ -30,6 +34,7 @@ cc_defaults {
         "libhidlbase",
         "liblog",
         "libutils",
+        "vendor.samsung.hardware.camera.iris-V1-ndk",
     ],
     static_libs: [
         "android.hardware.camera.common-helper.samsung",
@@ -37,6 +42,8 @@ cc_defaults {
     ],
     header_libs: [
         "libhardware_headers.camera3_samsung",
+        // hardware/camera.h (HAL1) for the iris camera
+        "libhardware_headers",
     ],
 }
 

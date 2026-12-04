@@ -1,0 +1,13 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Provides the libgui symbols libIrisService.so needs (see ConsumerListener.cpp).
+cc_library_shared {
+    name: "libshim_iris",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["ConsumerListener.cpp"],
+    shared_libs: ["libutils"],
+}

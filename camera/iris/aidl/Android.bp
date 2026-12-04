@@ -1,0 +1,32 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Private interface between the camera provider (which owns the hidden IR
+// camera, id 90) and the iris biometrics HAL. Vendor-to-vendor only.
+aidl_interface {
+    name: "vendor.samsung.hardware.camera.iris",
+    owner: "samsung",
+    vendor_available: true,
+    srcs: ["vendor/samsung/hardware/camera/iris/*.aidl"],
+    stability: "vintf",
+    frozen: true,
+    versions_with_info: [
+        {
+            version: "1",
+            imports: [],
+        },
+    ],
+    backend: {
+        cpp: {
+            enabled: false,
+        },
+        java: {
+            enabled: false,
+        },
+        ndk: {
+            enabled: true,
+        },
+    },
+}

@@ -1,0 +1,9 @@
+service vendor.face-iris /vendor/bin/hw/android.hardware.biometrics.face-service.samsung-iris
+    class late_start
+    user system
+    group system camera
+    task_profiles ProcessCapacityHigh
+
+on post-fs-data
+    # Iris templates, one directory per user (created by the HAL)
+    mkdir /data/vendor/iris 0770 system system

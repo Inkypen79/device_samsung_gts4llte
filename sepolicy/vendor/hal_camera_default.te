@@ -6,3 +6,6 @@ allow hal_camera_default sysfs_camera:file rw_file_perms;
 dontaudit hal_camera_default persist_debug_prop:file { getattr open read };
 
 set_prop(hal_camera_default, vendor_camera_prop);
+
+# Iris camera (camera 90) service for the iris HAL
+add_service(hal_camera_default, hal_iris_camera_service)

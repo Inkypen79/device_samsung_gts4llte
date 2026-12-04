@@ -11,6 +11,14 @@
             <instance>default</instance>
         </interface>
     </hal>
+    <hal format="aidl" optional="true">
+        <name>vendor.samsung.hardware.camera.iris</name>
+        <version>1</version>
+        <interface>
+            <name>IIrisCamera</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
     <hal format="hidl" optional="true">
         <name>vendor.samsung.hardware.camera.provider</name>
         <version>3.0</version>

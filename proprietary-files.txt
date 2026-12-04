@@ -534,6 +534,11 @@ vendor/firmware/ipa_fws.b04
 vendor/firmware/ipa_fws.elf
 vendor/firmware/ipa_fws.mdt
 
+# Iris - moved from system to vendor, see extract-files.py fixups
+system/lib64/hw/iris.default.so:vendor/lib64/hw/iris.default.so
+system/lib64/libIrisService.so:vendor/lib64/libIrisService.so
+system/lib64/libIrisTlc.so:vendor/lib64/libIrisTlc.so
+
 # Keymaster
 vendor/lib64/hw/keystore.mdfpp.so
 vendor/lib64/hw/keystore.msm8998.so

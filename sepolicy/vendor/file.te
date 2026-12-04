@@ -36,3 +36,6 @@ type omr_file, fs_type;
 # Trustonic
 type mobicore_vendor_data_file, file_type, data_file_type;
 type mobicore_vendor_file, file_type, vendor_file_type;
+
+# Iris templates
+type iris_data_file, file_type, data_file_type;

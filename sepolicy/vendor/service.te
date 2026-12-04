@@ -1,0 +1,2 @@
+# Iris camera service, hosted by the camera provider for the iris HAL
+type hal_iris_camera_service, protected_service, service_manager_type;

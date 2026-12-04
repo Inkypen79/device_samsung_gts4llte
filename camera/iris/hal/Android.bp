@@ -1,0 +1,38 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Iris recognition (Samsung sec_iris) as an AIDL face HAL. Loads the stock
+// iris.default.so -> libIrisService.so -> libIrisTlc.so blobs (64-bit) and
+// gets IR frames from the camera provider's IIrisCamera service.
+cc_binary {
+    name: "android.hardware.biometrics.face-service.samsung-iris",
+    vendor: true,
+    relative_install_path: "hw",
+    compile_multilib: "64",
+    init_rc: ["android.hardware.biometrics.face-service.samsung-iris.rc"],
+    vintf_fragments: ["android.hardware.biometrics.face-service.samsung-iris.xml"],
+    srcs: [
+        "Face.cpp",
+        "IrisDevice.cpp",
+        "Session.cpp",
+        "service.cpp",
+    ],
+    shared_libs: [
+        "android.hardware.biometrics.common-V4-ndk",
+        "android.hardware.biometrics.face-V4-ndk",
+        "android.hardware.common-V2-ndk",
+        "android.hardware.keymaster-V4-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libhardware",
+        "liblog",
+        // face V4's FaceEnrollOptions carries an android.view.Surface
+        // (android/native_window_aidl.h)
+        "libnativewindow",
+        "vendor.samsung.hardware.camera.iris-V1-ndk",
+    ],
+    header_libs: ["libhardware_headers"],
+    required: ["libshim_iris"],
+}

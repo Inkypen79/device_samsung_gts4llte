@@ -1,0 +1,24 @@
+# Iris face HAL (android.hardware.biometrics.face-service.samsung-iris)
+
+# IR frames from the camera provider's IIrisCamera service
+allow hal_face_default hal_iris_camera_service:service_manager find;
+binder_call(hal_face_default, hal_camera_default)
+binder_call(hal_camera_default, hal_face_default)
+allow hal_face_default hal_camera_default:fd use;
+
+# libIrisTlc: QSEECom (sec_iris, keymaster and authhat TAs) and ION buffers
+allow hal_face_default tee_device:chr_file rw_file_perms;
+allow hal_face_default ion_device:chr_file r_file_perms;
+r_dir_file(hal_face_default, firmware_file)
+
+# Templates in /data/vendor/iris/<user>
+allow hal_face_default iris_data_file:dir create_dir_perms;
+allow hal_face_default iris_data_file:file create_file_perms;
+
+# Enrollment preview: buffers of Settings' preview Surface come from the
+# graphics allocator and are locked through the mapper to draw the IR preview
+hal_client_domain(hal_face_default, hal_graphics_allocator)
+allow hal_face_default hal_graphics_allocator:fd use;
+allow hal_face_default hal_graphics_mapper_hwservice:hwservice_manager find;
+# The Adreno gralloc mapper opens the GPU device to lock buffers
+allow hal_face_default gpu_device:chr_file rw_file_perms;
