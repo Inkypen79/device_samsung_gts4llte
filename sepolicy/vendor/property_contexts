@@ -9,6 +9,9 @@ persist.vendor.bt.		u:object_r:vendor_bluetooth_prop:s0
 camera.				u:object_r:vendor_camera_prop:s0
 cameradaemon.			u:object_r:vendor_camera_prop:s0
 persist.camera.			u:object_r:vendor_camera_prop:s0
+persist.capture.burst.exposures	u:object_r:vendor_camera_prop:s0
+persist.denoise.process.plates	u:object_r:vendor_camera_prop:s0
+persist.tnr.process.plates	u:object_r:vendor_camera_prop:s0
 ro.camera.			u:object_r:vendor_camera_prop:s0
 service.camera.			u:object_r:vendor_camera_prop:s0
 sys.cameramode.			u:object_r:vendor_camera_prop:s0
@@ -25,7 +28,9 @@ persist.partial.skip		u:object_r:exported_default_prop:s0
 persist.sys.omc_etcpath		u:object_r:exported_default_prop:s0
 persist.sys.omc_support		u:object_r:exported_default_prop:s0
 ro.build.			u:object_r:exported_default_prop:s0
+ro.chipname			u:object_r:exported_default_prop:s0
 ro.csc.				u:object_r:exported_default_prop:s0
+ro.factory.factory_binary	u:object_r:exported_default_prop:s0
 ro.omc.				u:object_r:exported_default_prop:s0
 ro.product_ship			u:object_r:exported_default_prop:s0
 ro.security.			u:object_r:exported_default_prop:s0
