@@ -285,13 +285,11 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/samsung \
     vendor/qcom/opensource/usb/etc
 
-# UFFD GC
-PRODUCT_ENABLE_UFFD_GC := false
-OVERRIDE_ENABLE_UFFD_GC := false
-
 # USB
 PRODUCT_PACKAGES += \
-    android.hardware.usb@1.3-service.basic
+    android.hardware.usb-service.qti \
+    android.hardware.usb.gadget-service.qti \
+    usb_compositions.conf
 
 # Vibrator
 PRODUCT_PACKAGES += \
@@ -313,6 +311,9 @@ PRODUCT_PACKAGES += \
     hostapd \
     wpa_supplicant \
     wpa_supplicant.conf
+
+PRODUCT_PACKAGES += \
+    NcmTetheringOverlay
 
 # WiFi firmware symlinks
 PRODUCT_PACKAGES += \
