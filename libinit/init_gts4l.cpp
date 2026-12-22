@@ -73,11 +73,12 @@ void vendor_load_properties() {
 
     if (model == "SM-T835") {
         set_build_fingerprint("gts4llte", "gts4lltexx", "T835XXU5CVG2");
+        property_override("ro.boot.product.vendor.sku", "lte");
     } else if (model == "SM-T830") {
         set_build_fingerprint("gts4lwifi", "gts4lwifixx", "T830XXU5CVG2");
         property_override("ro.radio.noril", "yes");
     } else {
-        LOG(ERROR) << __func__ << ": Coudn't indentify model!";
+        LOG(ERROR) << __func__ << ": Couldn't identify model!";
     }
 
     set_ro_build_prop("model", model);
