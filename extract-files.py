@@ -43,7 +43,8 @@ blob_fixups: blob_fixups_user_type = {
     ('vendor/bin/wvkprov'): blob_fixup()
         .add_needed('liblog.so'),
     ('vendor/lib/hw/android.hardware.soundtrigger@2.1-impl.so'): blob_fixup()
-        .replace_needed('android.hardware.soundtrigger@2.0-core.so', 'android.hardware.soundtrigger@2.0-core-v29.so'),
+        .replace_needed('android.hardware.soundtrigger@2.0-core.so', 'android.hardware.soundtrigger@2.0-core-v29.so')
+        .add_needed('libsoundtrigger_shim.so'),
     ('vendor/lib/libhifills.so', 'vendor/lib64/libhifills.so'): blob_fixup()
         .add_needed('libdemangle.so')
         .add_needed('libprocessgroup.so'),
